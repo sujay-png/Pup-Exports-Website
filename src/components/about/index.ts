@@ -1,0 +1,11 @@
+﻿export { AboutHeroSection } from "./AboutHeroSection";
+export { OurStorySection } from "./OurStorySection";
+export { ExpertiseSection } from "./ExpertiseSection";
+export { PremiumLeatherGiftsSection } from "./PremiumLeatherGiftsSection";
+export { default as OurValuesSection } from "./OurValuesSection";
+export { CommitmentSection } from "./CommitmentSection";
+export { WhyChooseSection } from "./WhyChooseSection";
+export { default as WhoWeWorkWithSection } from "./WhoWeWorkWithSection";
+export { AboutClosingBanner } from "./AboutClosingBanner";
+export { AboutClosingTaglineSection } from "./AboutClosingTaglineSection";
+export { ScrollDirectionImage } from "./ScrollDirectionImage";
