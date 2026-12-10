@@ -1,26 +1,124 @@
 @import "tailwindcss";
 
 :root {
+  color-scheme: light;
+
+  /* White Background and Navy Blue Text Theme */
   --background: #ffffff;
-  --foreground: #171717;
+  --foreground: #0a192f;
+
+  /* Primary Navy Blue */
+  --primary: #0a192f;
+  --primary-foreground: #ffffff;
+
+  /* Secondary subtle cool white/light navy tint */
+  --secondary: #f4f7fb;
+  --secondary-foreground: #0a192f;
+
+  /* Muted text in navy tone */
+  --muted: #f0f4f9;
+  --muted-foreground: #334e68;
+
+  /* Vibrant navy/royal accent */
+  --accent: #1e3a8a;
+  --accent-foreground: #ffffff;
+
+  /* Clean subtle borders */
+  --border: #dbe4ef;
+  --ring: #0a192f;
+
+  /* Cards in pure white */
+  --card: #ffffff;
+  --card-foreground: #0a192f;
+
+  /* Navy Palette Shades */
+  --navy-950: #050d1a;
+  --navy-900: #0a192f;
+  --navy-800: #112240;
+  --navy-700: #1b355d;
+  --navy-600: #1e3a8a;
+  --navy-500: #2563eb;
+  --navy-100: #e2ecf8;
+  --navy-50: #f4f8fd;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-border: var(--border);
+  --color-ring: var(--ring);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+
+  --color-navy-950: var(--navy-950);
+  --color-navy-900: var(--navy-900);
+  --color-navy-800: var(--navy-800);
+  --color-navy-700: var(--navy-700);
+  --color-navy-600: var(--navy-600);
+  --color-navy-500: var(--navy-500);
+  --color-navy-100: var(--navy-100);
+  --color-navy-50: var(--navy-50);
+
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html,
+body {
+  background-color: #ffffff !important;
+  color: #0a192f !important;
+  font-family: var(--font-sans), system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  min-height: 100vh;
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* Hide scrollbar utilities */
+.no-visible-scrollbar::-webkit-scrollbar,
+.no-scrollbar::-webkit-scrollbar {
+  display: none !important;
+}
+
+.no-visible-scrollbar,
+.no-scrollbar {
+  -ms-overflow-style: none !important;
+  scrollbar-width: none !important;
+}
+
+/* Dual-thumb price range slider */
+.pup-range-input {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  pointer-events: none;
+}
+
+.pup-range-input::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 15px;
+  width: 15px;
+  border-radius: 9999px;
+  background: #239bd8;
+  border: none;
+  cursor: pointer;
+  pointer-events: auto;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.18);
+}
+
+.pup-range-input::-moz-range-thumb {
+  height: 15px;
+  width: 15px;
+  border-radius: 9999px;
+  background: #239bd8;
+  border: none;
+  cursor: pointer;
+  pointer-events: auto;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.18);
 }
