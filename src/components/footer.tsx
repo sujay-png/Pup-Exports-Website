@@ -11,32 +11,32 @@ export function Footer() {
         {/* Main Clean Multi-Column Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-y-8 gap-x-8 lg:gap-x-10 pb-8 border-b border-[#CCB499]">
           {/* Brand Info Column */}
-          <div className="lg:col-span-4 space-y-3.5">
+          <div className="lg:col-span-4 flex flex-col items-center text-center space-y-3.5">
             <Link href="/" className="inline-block">
               <img
                 src="/logo_black.svg"
                 alt="PUP Exports Pvt Ltd"
                 width={160}
                 height={44}
-                className="h-12 sm:h-14 w-auto object-contain"
+                className="h-12 sm:h-14 w-auto object-contain mx-auto"
               />
             </Link>
 
-            <p className="text-sm text-[#4A413C] leading-relaxed max-w-xs">
+            <p className="text-sm text-[#4A413C] leading-relaxed max-w-xs mx-auto">
               Specialist manufacturing of retail-quality custom corporate diaries, bespoke notebooks, and executive gifts for brands worldwide.
             </p>
 
-            <div className="space-y-1.5 text-sm text-[#160d07] pt-1">
+            <div className="flex flex-col items-center space-y-1.5 text-sm text-[#160d07] pt-1">
               <a
                 href="tel:+917410010007"
-                className="flex items-center gap-2 hover:text-[#714236] transition-colors"
+                className="flex items-center justify-center gap-2 hover:text-[#714236] transition-colors"
               >
                 <Phone className="w-3.5 h-3.5 text-[#714236] shrink-0" />
                 <span className="font-semibold">+91 74100 10007</span>
               </a>
               <a
                 href="mailto:info@pupexports.com"
-                className="flex items-center gap-2 hover:text-[#714236] transition-colors"
+                className="flex items-center justify-center gap-2 hover:text-[#714236] transition-colors"
               >
                 <Mail className="w-3.5 h-3.5 text-[#714236] shrink-0" />
                 <span>info@pupexports.com</span>

@@ -28,33 +28,32 @@ export async function ProfessionalNotebooksSection() {
   return (
     <section className="relative w-full bg-[#FAF6F1] py-14 sm:py-20 border-t border-[#CCB499]/60">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
-        {/* Asymmetric Split: Left Content + Right Sliding Cards */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
-          {/* Left Column: Minimal Editorial Content + Banner Visual */}
-          <div className="lg:col-span-5 space-y-5">
+        {/* Split Row: Left Banner Visual + Right Editorial Content */}
+        <div className="grid grid-cols-1 md:grid-cols-12 gap-8 lg:gap-12 items-center">
+          {/* Left Column: Banner Visual */}
+          <div className="md:col-span-5">
             <div className="overflow-hidden rounded-md border border-[#CCB499] bg-white shadow-xs">
               <img
                 src={professionalNotebooksData.bannerImage}
                 alt={professionalNotebooksData.title}
-                className="w-full h-44 sm:h-48 object-cover"
+                className="w-full h-44 sm:h-48 lg:h-56 object-cover"
               />
             </div>
-
-            <div className="space-y-3">
-              <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-[#4A413C]">
-                {professionalNotebooksData.title}
-              </h2>
-              <p className="text-xs sm:text-sm text-[#4A413C]/85 leading-relaxed">
-                {professionalNotebooksData.description}
-              </p>
-            </div>
           </div>
 
-          {/* Right Column: Live WordPress Sliding Product Cards with Chevron Arrows */}
-          <div className="lg:col-span-7">
-            <NotebooksSlider items={slideItems} />
+          {/* Right Column: Minimal Editorial Content */}
+          <div className="md:col-span-7 space-y-3">
+            <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-[#4A413C]">
+              {professionalNotebooksData.title}
+            </h2>
+            <p className="text-xs sm:text-sm text-[#4A413C]/85 leading-relaxed">
+              {professionalNotebooksData.description}
+            </p>
           </div>
         </div>
+
+        {/* Live WordPress Sliding Product Cards with Chevron Arrows */}
+        <NotebooksSlider items={slideItems} />
 
         {/* Bottom Minimal CTA */}
         <div className="flex justify-center pt-2">

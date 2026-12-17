@@ -24,6 +24,7 @@ import {
 } from "@/lib/cart";
 
 export const navItems = [
+  { name: "Home", link: "/" },
   { name: "About Us", link: "/about" },
   { name: "Diaries", link: "/diaries" },
   { name: "Notebooks", link: "/notebooks" },

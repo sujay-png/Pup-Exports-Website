@@ -34,18 +34,6 @@ export default function DiariesPage() {
       >
         <DiaryRangesSection />
       </Suspense>
-
-      {/* 4. Next Section Placeholder — ready for upcoming Diaries sections */}
-      <section className="relative w-full bg-[#FAF6F1] py-16 sm:py-20 px-4 sm:px-6 lg:px-8 flex items-center justify-center">
-        <div className="max-w-md mx-auto text-center space-y-2.5">
-          <p className="text-xs font-semibold uppercase tracking-widest text-[#714236]">
-            Diaries Collection
-          </p>
-          <p className="text-xs sm:text-sm text-[#4A413C]/75 leading-relaxed">
-            Ready for the next section whenever you share it!
-          </p>
-        </div>
-      </section>
     </main>
   );
 }
